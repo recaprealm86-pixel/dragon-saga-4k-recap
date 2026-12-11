@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://recaprealm86-pixel.github.io/dragon-saga-4k-recap/sitemap.xml
